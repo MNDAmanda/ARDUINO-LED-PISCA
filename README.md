@@ -1,4 +1,4 @@
-# led-pisca
+# led-pisca C++ code
 
 int led1=9;
 int led2=12;
